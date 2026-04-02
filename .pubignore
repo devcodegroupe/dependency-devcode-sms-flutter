@@ -1,0 +1,8 @@
+# Exclude CI configs, editor settings, and local dev files
+.github/
+.vscode/
+.idea/
+*.iml
+
+# Exclude example app from pub package size
+# (keep example/ if you want pub.dev to show it — we keep it)

@@ -1,0 +1,28 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Style
+    - prefer_single_quotes
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_final_locals
+    - avoid_print
+    - use_super_parameters
+    # Documentation — pub.dev requires ≥20% of public API to be documented
+    - public_member_api_docs
+    # Safety
+    - avoid_dynamic_calls
+    - cancel_subscriptions
+    - close_sinks
+    - literal_only_boolean_expressions
+    - no_adjacent_strings_in_list
+
+analyzer:
+  errors:
+    # Treat missing docs as a warning, not an error
+    public_member_api_docs: warning
+  exclude:
+    - example/**
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
